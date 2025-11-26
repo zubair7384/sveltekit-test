@@ -20,10 +20,35 @@
   margin-top: 8rem;
 }
 
+.mobile-button {
+  display: none;
+}
+
 @media (max-width: 850px) {
   .hero-section::after {
     bottom: -25px;
     height: 80px;
+  }
+  .mobile-button {
+    display: flex;
+    justify-content: center;
+    background: #ffffff;
+    height: 120px;
+    align-items: self-start;
+    padding-top: 2rem;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-top: -6rem;
+    position: relative;
+    box-shadow: 4px -5px 18px -14px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 4px -5px 18px -14px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 4px -5px 18px -14px rgba(0, 0, 0, 0.75);
+  }
+  .mobile-button button {
+    padding: 0.7rem 8rem;
+  }
+  .step-section {
+    margin-top: 0;
   }
 }
 
@@ -87,4 +112,9 @@
     21% 93%,
     12% 97%
   );
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  display: none;
 }
